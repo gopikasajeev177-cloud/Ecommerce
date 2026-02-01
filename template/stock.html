@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+{% load static %}
+<html lang="en">
+<body>
+{% block content %}
+<div class="container text-center text-dark w-75 p-5 mt-3 border border-2 border-success">
+    <h3 class="fs-4 fw-bold text-success">Add stock page</h3>
+    <form method="post">
+        {% csrf_token %}
+        {{form|crispy}}
+        <input type="submit" class="btn btn-success text-light fw-bold">
+    </form>
+</div>
+{% endblock %}
+</body>
+</html>
